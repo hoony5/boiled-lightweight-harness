@@ -1,0 +1,11 @@
+[package]
+name = "boiled-lightweight-harness"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+serde_json = { version = "=1.0.154", features = ["arbitrary_precision"] }
+boiled-json-input = { git = "https://github.com/hoony5/boiled-agent-flow.git", rev = "fbdb6f410b08816ae4f9123ec45a9c38615070a0" }
+boiled-ballistic = { git = "https://github.com/hoony5/boiled-agent-flow.git", rev = "fbdb6f410b08816ae4f9123ec45a9c38615070a0" }
+boiled-evidence = { git = "https://github.com/hoony5/boiled-agent-flow.git", rev = "fbdb6f410b08816ae4f9123ec45a9c38615070a0" }

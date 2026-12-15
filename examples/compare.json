@@ -1,0 +1,14 @@
+{
+  "op": "ballistic",
+  "request": {
+    "op": "compare",
+    "max_workers": 2,
+    "node_budget": 20000,
+    "tasks": {
+      "core": {"duration": {"lower": 40, "upper": 60}},
+      "api": {"duration": {"lower": 20, "upper": 30}},
+      "store": {"duration": {"lower": 25, "upper": 35}, "depends_on": ["api"]},
+      "review": {"duration": {"lower": 10, "upper": 15}, "depends_on": ["core", "store"]}
+    }
+  }
+}
