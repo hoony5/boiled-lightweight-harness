@@ -1,6 +1,6 @@
 # BOILED Lightweight Harness
 
-Estimate serial and parallel schedules for the same work graph. Check dependencies, readiness and completion using JSON on standard input. The CLI uses the [public Agent Flow kernels](https://github.com/hoony5/boiled-agent-flow/tree/56656b880aeb52aec5bf530788ade02da5fa9ff1) pinned in Cargo.lock.
+Estimate serial and parallel schedules for the same work graph. Check dependencies, readiness and completion using JSON on standard input. The CLI uses the [public Agent Flow kernels](https://github.com/hoony5/boiled-agent-flow/tree/163660e744e3a4683d3cad35773ec7a03ee70e42) pinned in Cargo.lock.
 
 ## Run the example
 
@@ -35,7 +35,7 @@ Send one JSON object per process, up to 2 MiB. Success returns an `agent-flow-po
 {"op":"ballistic","request":{"op":"order","dependencies":{"review":["build"],"build":[]}}}
 ```
 
-The result is `["build","review"]`. Use `{"op":"capabilities"}` to list the allowed Evidence operations. [Ballistic](https://github.com/hoony5/boiled-agent-flow/tree/56656b880aeb52aec5bf530788ade02da5fa9ff1/native/ballistic) accepts a nested request. [Evidence](https://github.com/hoony5/boiled-agent-flow/tree/56656b880aeb52aec5bf530788ade02da5fa9ff1/native/evidence) takes fields at the top level.
+The result is `["build","review"]`. Use `{"op":"capabilities"}` to list the allowed Evidence operations. [Ballistic](https://github.com/hoony5/boiled-agent-flow/tree/163660e744e3a4683d3cad35773ec7a03ee70e42/native/ballistic) accepts a nested request. [Evidence](https://github.com/hoony5/boiled-agent-flow/tree/163660e744e3a4683d3cad35773ec7a03ee70e42/native/evidence) takes fields at the top level.
 
 ```json
 {"op":"mission_progress","tasks":[{"stage":"review","acceptance":["smoke"],"passed_ac":[],"verified":true}]}

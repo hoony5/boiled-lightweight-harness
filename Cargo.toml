@@ -5,7 +5,7 @@ edition = "2024"
 publish = false
 
 [dependencies]
-serde_json = { version = "=1.0.154", features = ["arbitrary_precision"] }
-boiled-json-input = { git = "https://github.com/hoony5/boiled-agent-flow.git", rev = "56656b880aeb52aec5bf530788ade02da5fa9ff1" }
-boiled-ballistic = { git = "https://github.com/hoony5/boiled-agent-flow.git", rev = "56656b880aeb52aec5bf530788ade02da5fa9ff1" }
-boiled-evidence = { git = "https://github.com/hoony5/boiled-agent-flow.git", rev = "56656b880aeb52aec5bf530788ade02da5fa9ff1" }
+serde_json = { version = "=1.0.157", features = ["arbitrary_precision"] }
+boiled-json-input = { git = "https://github.com/hoony5/boiled-agent-flow.git", rev = "163660e744e3a4683d3cad35773ec7a03ee70e42" }
+boiled-ballistic = { git = "https://github.com/hoony5/boiled-agent-flow.git", rev = "163660e744e3a4683d3cad35773ec7a03ee70e42" }
+boiled-evidence = { git = "https://github.com/hoony5/boiled-agent-flow.git", rev = "163660e744e3a4683d3cad35773ec7a03ee70e42" }
