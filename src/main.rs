@@ -20,7 +20,7 @@ const OPS: &[&str] = &[
     "milestone_rollup",
     "skill_rank",
 ];
-const REV: &str = "fbdb6f410b08816ae4f9123ec45a9c38615070a0";
+const REV: &str = "56656b880aeb52aec5bf530788ade02da5fa9ff1";
 
 fn project(v: Value) -> Result<Value, String> {
     let object = v.as_object().ok_or("invalid_request")?;

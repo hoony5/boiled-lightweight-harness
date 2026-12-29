@@ -35,7 +35,7 @@ dependencies = [
 [[package]]
 name = "boiled-ballistic"
 version = "0.5.0"
-source = "git+https://github.com/hoony5/boiled-agent-flow.git?rev=fbdb6f410b08816ae4f9123ec45a9c38615070a0#fbdb6f410b08816ae4f9123ec45a9c38615070a0"
+source = "git+https://github.com/hoony5/boiled-agent-flow.git?rev=56656b880aeb52aec5bf530788ade02da5fa9ff1#56656b880aeb52aec5bf530788ade02da5fa9ff1"
 dependencies = [
  "boiled-json-input",
  "serde",
@@ -46,7 +46,7 @@ dependencies = [
 [[package]]
 name = "boiled-evidence"
 version = "0.18.0"
-source = "git+https://github.com/hoony5/boiled-agent-flow.git?rev=fbdb6f410b08816ae4f9123ec45a9c38615070a0#fbdb6f410b08816ae4f9123ec45a9c38615070a0"
+source = "git+https://github.com/hoony5/boiled-agent-flow.git?rev=56656b880aeb52aec5bf530788ade02da5fa9ff1#56656b880aeb52aec5bf530788ade02da5fa9ff1"
 dependencies = [
  "aho-corasick",
  "base64",
@@ -64,7 +64,7 @@ dependencies = [
 [[package]]
 name = "boiled-json-input"
 version = "0.1.0"
-source = "git+https://github.com/hoony5/boiled-agent-flow.git?rev=fbdb6f410b08816ae4f9123ec45a9c38615070a0#fbdb6f410b08816ae4f9123ec45a9c38615070a0"
+source = "git+https://github.com/hoony5/boiled-agent-flow.git?rev=56656b880aeb52aec5bf530788ade02da5fa9ff1#56656b880aeb52aec5bf530788ade02da5fa9ff1"
 dependencies = [
  "serde_json",
 ]
