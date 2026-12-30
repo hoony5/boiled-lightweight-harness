@@ -22,6 +22,7 @@ fn invoke(raw: &str, success: bool) -> Value {
     assert_eq!(o.status.code(), Some(if success { 0 } else { 2 }), "{o:?}");
     if success {
         let v: Value = serde_json::from_slice(&o.stdout).unwrap();
+        assert_eq!(v["source_revision"], env!("BOILED_AGENT_FLOW_REVISION"));
         for key in [
             "independent_qa",
             "execution_authorized",

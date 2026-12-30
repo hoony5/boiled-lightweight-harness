@@ -20,7 +20,7 @@ const OPS: &[&str] = &[
     "milestone_rollup",
     "skill_rank",
 ];
-const REV: &str = "56656b880aeb52aec5bf530788ade02da5fa9ff1";
+const REV: &str = env!("BOILED_AGENT_FLOW_REVISION");
 
 fn project(v: Value) -> Result<Value, String> {
     let object = v.as_object().ok_or("invalid_request")?;
